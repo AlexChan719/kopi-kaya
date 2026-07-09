@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #FAF3E9;
+  color: #1C1C1C;
+}
+
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+  background-color: #3E2723;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FAF3E9;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #F0E0C8;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #3E2723;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #1C1C1C;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #4E6E58;
+  color: #FAF3E9;
+  padding: 12px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #3d5646;
+}
+
+.menu-page {
+  padding: 60px 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.menu-page h1 {
+  text-align: center;
+  color: #3E2723;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.menu-card {
+  background-color: #F0E0C8;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card h2 {
+  font-size: 18px;
+  color: #3E2723;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #4E6E58;
+  font-size: 20px;
+}
+
+.contact-page {
+  padding: 60px 40px;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-page h1 {
+  color: #3E2723;
+  margin-bottom: 15px;
+}
+
+.contact-page > p {
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.contact-card {
+  background-color: #F0E0C8;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card p {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.contact-card a {
+  color: #4E6E58;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
